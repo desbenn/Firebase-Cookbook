@@ -54,7 +54,7 @@
   "dependencies": {
     "bplist-creator": "0.0.7",
     "bplist-parser": "0.1.1",
-    "plist": "2.0.1"
+    "plist": "5.0.1"
   },
   "description": "A wrapper utility for interacting with plist data.",
   "devDependencies": {
